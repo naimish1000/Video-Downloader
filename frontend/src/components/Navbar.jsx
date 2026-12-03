@@ -15,7 +15,7 @@ function Navbar() {
               />
             </svg>
           </span>
-          <span>clipfetch</span>
+          <span>GrabeClip</span>
         </a>
         <div className="navbar__links">
           <a href="#how-it-works">How it works</a>

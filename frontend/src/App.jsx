@@ -34,9 +34,9 @@ function App() {
               path="/about"
               element={
                 <div className="simple-page">
-                  <h1>About ClipFetch</h1>
+                  <h1>About GrabeClip</h1>
                   <p>
-                    ClipFetch provides simple and convenient
+                    GrabeClip provides simple and convenient
                     video tools for authorized content.
                   </p>
                 </div>
@@ -50,7 +50,7 @@ function App() {
                 <div className="simple-page">
                   <h1>Contact Us</h1>
                   <p>
-                    Get in touch with the ClipFetch team.
+                    Get in touch with the GrabeClip team.
                   </p>
                 </div>
               }
